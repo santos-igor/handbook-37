@@ -1,0 +1,7 @@
+{
+  "title": "Acme handbook",
+  "search": {
+    "provider": "acme-search",
+    "api_key": ""
+  }
+}
